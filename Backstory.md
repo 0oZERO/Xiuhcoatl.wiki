@@ -4,3 +4,15 @@ The Four Universes that have come before ours came to ruin because of the pettin
 
 The Gods constructed this Temple to test the strength, intelligence, agility, and wisdom of those who enter so that only a worthy mortal can be bestowed the great power that lies within it. Each former Sun God created their own trial from that of their downfall and failure as the Sun God to protect Mankind from destruction. To pass a trial is to learn from their mistakes. Only by overcoming the past can the mortal save the future from destruction. 
 
+**Overview**
+
+- Modern Day
+- The character is a modern Aztec who still holds onto the ideas of the past
+    //They do not sacrifice people, just take the teachings and stories to heart
+- The Temple is hidden and secluded in modern day Mexico. 
+    //In the forest far from the eyes of society surrounded by trees, overgrown
+- The character is an explorer who has been searching for the Temple their whole life
+- The game starts with on the brink of discovery, they are deep in the forest alone 
+    //After the game starts the player walks a bit through the forest and finds the Temple entrance. 
+
+
