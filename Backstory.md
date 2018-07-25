@@ -8,11 +8,11 @@ The Gods constructed this Temple to test the strength, intelligence, agility, an
 
 - Modern Day
 - The character is a modern Aztec who still holds onto the ideas of the past
-    -They do not sacrifice people, just take the teachings and stories to heart
+    * They do not sacrifice people, just take the teachings and stories to heart
 - The Temple is hidden and secluded in modern day Mexico. 
-    //In the forest far from the eyes of society surrounded by trees, overgrown
+    * In the forest far from the eyes of society surrounded by trees, overgrown
 - The character is an explorer who has been searching for the Temple their whole life
 - The game starts with on the brink of discovery, they are deep in the forest alone 
-    //After the game starts the player walks a bit through the forest and finds the Temple entrance. 
+    * After the game starts the player walks a bit through the forest and finds the Temple entrance. 
 
 
