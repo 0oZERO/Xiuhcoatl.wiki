@@ -12,7 +12,7 @@ The Gods constructed this Temple to test the strength, intelligence, agility, an
 - The Temple is hidden and secluded in modern day Mexico. 
     * In the forest far from the eyes of society surrounded by trees, overgrown
 - The character is an explorer who has been searching for the Temple their whole life
-- The game starts with on the brink of discovery, they are deep in the forest alone 
+- The game starts with them on the brink of discovery, they are deep in the forest alone 
     * After the game starts the player walks a bit through the forest and finds the Temple entrance. 
 
 
