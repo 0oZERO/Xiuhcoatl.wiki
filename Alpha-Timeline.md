@@ -1,6 +1,6 @@
 The Alpha stage development is where we have a solid idea of what the game is going to be and the direction we are headed. This is where we are adding features, planning game flow, figuring out what works and what does not for our intended final product. 
 
-**Alpha 1.0**
+**Alpha 1.0 - In Progress**
 
 Basic level with around 5 full challenges and puzzles for the player to overcome. These are back to back, course clear style. This is to demonstrate where we are gameplay wise and to understand more about the type of game we are building. A few environmental assets are necessary to get a visual idea of what the environment will look like. 
 
