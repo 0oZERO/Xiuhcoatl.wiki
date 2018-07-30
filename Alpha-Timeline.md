@@ -1,0 +1,13 @@
+The Alpha stage development is where we have a solid idea of what the game is going to be and the direction we are headed. This is where we are adding features, planning game flow, figuring out what works and what does not for our intended final product. 
+
+**Alpha 1.0**
+
+Basic level with around 5 full challenges and puzzles for the player to overcome. These are back to back, course clear style. This is to demonstrate where we are gameplay wise and to understand more about the type of game we are building. A few environmental assets are necessary to get a visual idea of what the environment will look like. 
+
+Checklist:
+* 5 working challenges/puzzles with a clear objective to overcome. 
+* Have a working Checkpoint System with a checkpoint in each challenge/puzzle area
+* At least 5 Environmental Assets (Pillars, Arrows, Arrow turrets, Walls, Pots, etc) that can be dropped into the level
+* Player Death, with some player feedback to let them know they died (Gray fade, "you died" sort of thing)
+* Minimal player feedback from the environment to let them know things are happening (an arrow is shot, a door is opening, etc) //can be placeholder sound effects. 
+* Player should be able to go through the entire level, dying multiple times, without the traps messing up. Bugs can exist, but an entire play through must be achievable. 
